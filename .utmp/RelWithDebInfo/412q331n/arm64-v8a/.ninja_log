@@ -1,0 +1,19 @@
+# ninja log v5
+69	16816	8107129563794561	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	d966e85fd5231cce
+31956	34812	8107129741497574	R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/412q331n/obj/arm64-v8a/libgame.so	6938ee09080b28b6
+123	17068	8107129567648580	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	c29f48b52cde9411
+17069	31954	8107129719194616	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1eda8d8fee2df55
+36	17093	8107129568514969	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	ee5113bc2e39911e
+17005	30186	8107129700536489	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	d8a615027f6b5603
+53	17630	8107129574289124	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	6badf8513d44561
+142	20065	8107129599503781	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	bd428573d27302a8
+1	22294	8107129620315615	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a645ec7e0e96410f
+21	17193	8136942051281060	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	c29f48b52cde9411
+212	17225	8136942051730811	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	ee5113bc2e39911e
+241	17272	8136942051960646	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	d8a615027f6b5603
+116	17363	8136942053189897	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	6badf8513d44561
+227	18220	8136942062042063	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	bd428573d27302a8
+99	18706	8136942067152327	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	a645ec7e0e96410f
+17194	20452	8136942084613938	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	d966e85fd5231cce
+17225	21094	8136942091055075	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	1eda8d8fee2df55
+21095	21634	8136942096514312	R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/412q331n/obj/arm64-v8a/libgame.so	6938ee09080b28b6

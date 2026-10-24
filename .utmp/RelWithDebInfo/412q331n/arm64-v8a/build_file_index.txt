@@ -1,0 +1,2 @@
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

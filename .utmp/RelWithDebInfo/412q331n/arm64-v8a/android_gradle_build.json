@@ -1,0 +1,39 @@
+{
+  "buildFiles": [
+    "R:\\Coding\\unity\\UnityHub\\UnityGames\\Aliens VS peoples\\Aliens VS Peoples\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\unityLibrary\\src\\main\\cpp\\CMakeLists.txt",
+    "R:\\Coding\\unity\\UnityHub\\UnityGames\\Aliens VS peoples\\Aliens VS Peoples\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\unityLibrary\\src\\main\\cpp\\GameActivity\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "R:\\Coding\\unity\\UnityHub\\unity version\\6000.3.21f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "R:\\Coding\\unity\\UnityHub\\UnityGames\\Aliens VS peoples\\Aliens VS Peoples\\.utmp\\RelWithDebInfo\\412q331n\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "R:\\Coding\\unity\\UnityHub\\unity version\\6000.3.21f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\SDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "R:\\Coding\\unity\\UnityHub\\UnityGames\\Aliens VS peoples\\Aliens VS Peoples\\.utmp\\RelWithDebInfo\\412q331n\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "game::@d02bb112ea9f9c2ed29f": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "game",
+      "output": "R:\\Coding\\unity\\UnityHub\\UnityGames\\Aliens VS peoples\\Aliens VS Peoples\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\unityLibrary\\build\\intermediates\\cxx\\RelWithDebInfo\\412q331n\\obj\\arm64-v8a\\libgame.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "R:\\Coding\\unity\\UnityHub\\unity version\\6000.3.21f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\NDK\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "R:\\Coding\\unity\\UnityHub\\unity version\\6000.3.21f1\\Editor\\Data\\PlaybackEngines\\AndroidPlayer\\NDK\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

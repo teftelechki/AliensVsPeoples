@@ -1,0 +1,17 @@
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\GAToUnityCallbacks.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroEnd.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroHeaderBegin.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\MacroSourceBegin.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAApplication.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAConfiguration.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGADebug.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAEvents.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAInput.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboard.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGASoftKeyboardCallbacks.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGATypes.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UGAVersion.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGACallbacks.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAConfigurationCallbacks.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAKeyEventCallbacks.h
+R:\Coding\unity\UnityHub\UnityGames\Aliens VS peoples\Aliens VS Peoples\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\UnityToGAMotionEventCallbacks.h

@@ -1,0 +1,5 @@
+R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/.utmp/RelWithDebInfo/412q331n/arm64-v8a/CMakeFiles/edit_cache.dir
+R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/.utmp/RelWithDebInfo/412q331n/arm64-v8a/CMakeFiles/rebuild_cache.dir
+R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/.utmp/RelWithDebInfo/412q331n/arm64-v8a/GameActivity/CMakeFiles/game.dir
+R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/.utmp/RelWithDebInfo/412q331n/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+R:/Coding/unity/UnityHub/UnityGames/Aliens VS peoples/Aliens VS Peoples/.utmp/RelWithDebInfo/412q331n/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

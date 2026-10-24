@@ -1,0 +1,523 @@
+fileFormatVersion: 2
+guid: ab651264eb0124f4bb7e9cbddda30302
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_0
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1799
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f960d9a03ab5da64f96a6095a17b0a4f
+      internalID: 1470498489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 244
+        width: 1829
+        height: 1966
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da603141a916c864281b4c940dd7f0a9
+      internalID: -1450582431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1785
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6018dab3aead1044ea81493f4abf705d
+      internalID: -1079302634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_3
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1778
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932c0aef7d7a88546a8bb7217398b423
+      internalID: 143985291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_4
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1723
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99249c43492fcd4b892423229fdeb4c
+      internalID: -1227348659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_5
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1702
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ef8748024144c4eb190dd27086fb72
+      internalID: 2057827860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_6
+      rect:
+        serializedVersion: 2
+        x: 1539
+        y: 1709
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87217fe3e3f2c4046b27b6258f2d386e
+      internalID: -118991488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_7
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1695
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4abc9ccde5ec3469ebe66eba37baa6
+      internalID: -1563675993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_8
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1617
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca42c41b203e7ed41bbfec1f3b79ae64
+      internalID: -773128168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_9
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1673
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37837c5c1523564d93aff4153e59a4a
+      internalID: 1201618618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_10
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 1055
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b89ecdc4a76924b9dfe4387ad70b39
+      internalID: -1045670014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_11
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1034
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c97054b6c09c14f83a3d9069412c59
+      internalID: -1085982174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_12
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1005
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f17d298b5c659d459d17ce999486182
+      internalID: -5918760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_13
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 1013
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b6462c48df57e42adbaca8fdec4d04
+      internalID: -821402443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_14
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 956
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424ee8fec41c94f4a8bf75a0d9455529
+      internalID: 220249879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_15
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 886
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c502dad1368ba4eaa975fc075fb967
+      internalID: -1718842989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_16
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 879
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18595de7d9adc4e46bea530079609a96
+      internalID: 717384249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 20e6347039dfb4f49b6403dacf9f78f8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_0: 1470498489
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_1: -1450582431
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_10: -1045670014
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_11: -1085982174
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_12: -5918760
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_13: -821402443
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_14: 220249879
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_15: -1718842989
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_16: 717384249
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_2: -1079302634
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_3: 143985291
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_4: -1227348659
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_5: 2057827860
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_6: -118991488
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_7: -1563675993
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_8: -773128168
+      1645770768_11-abrakadabra-fun-p-pesochnie-chasi-risunok-23-3658439938_9: 1201618618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
